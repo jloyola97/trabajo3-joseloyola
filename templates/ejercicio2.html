@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="card">
+    <h2>Formulario de Nombres</h2>
+    <form method="POST">
+        <label>Nombre 1:</label>
+        <input type="text" name="nombre1" required>
+        
+        <label>Nombre 2:</label>
+        <input type="text" name="nombre2" required>
+        
+        <label>Nombre 3:</label>
+        <input type="text" name="nombre3" required>
+        
+        <button type="submit" class="btn-submit">Enviar</button>
+    </form>
+    
+    {% if nombre %}
+        <div class="resultado">
+            <p>El nombre con mayor cantidad de caracteres es: <strong>{{ nombre }}</strong></p>
+            <p>El nombre tiene: <strong>{{ cantidad }} caracteres</strong></p>
+        </div>
+    {% endif %}
+    <br>
+    <a href="/" class="btn-volver">Volver al Menú</a>
+</div>
+{% endblock %}
